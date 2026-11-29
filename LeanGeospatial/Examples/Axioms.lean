@@ -1252,3 +1252,35 @@ project adds an `axiom` or leaves a proof unfinished (which shows up as
 /-- info: 'Geospatial.World.visible_segment' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms Geospatial.World.visible_segment
+
+/-- info: 'Geospatial.World.disjoint_image_of_clearance' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.World.disjoint_image_of_clearance
+
+/-- info: 'Geospatial.World.clearance_sharp' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.World.clearance_sharp
+
+/-- info: 'Geospatial.World.free_not_preconnected' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.World.free_not_preconnected
+
+/-- info: 'Geospatial.Network.walkLength_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.Network.walkLength_nonneg
+
+/-- info: 'Geospatial.Network.dist_le_walkLength' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.Network.dist_le_walkLength
+
+/-- info: 'Geospatial.Network.walkLength_append' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.Network.walkLength_append
+
+/-- info: 'Geospatial.Network.walkLength_reverse' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.Network.walkLength_reverse
+
+/-- info: 'Geospatial.Network.not_reachable_bot' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.Network.not_reachable_bot

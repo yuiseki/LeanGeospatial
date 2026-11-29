@@ -58,3 +58,5 @@ import LeanGeospatial.Spaces.ApproximationSummary
 import LeanGeospatial.Spaces.SphericalPartition
 import LeanGeospatial.Spaces.Exact3D
 import LeanGeospatial.World.Scene
+import LeanGeospatial.World.Reachability
+import LeanGeospatial.World.Network
