@@ -57,3 +57,4 @@ import LeanGeospatial.Spaces.IntrinsicVsAmbient
 import LeanGeospatial.Spaces.ApproximationSummary
 import LeanGeospatial.Spaces.SphericalPartition
 import LeanGeospatial.Spaces.Exact3D
+import LeanGeospatial.World.Scene

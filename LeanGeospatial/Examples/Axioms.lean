@@ -1208,3 +1208,47 @@ project adds an `axiom` or leaves a proof unfinished (which shows up as
 /-- info: 'Geospatial.Examples.ThreeSpaces.space3_vault_ntpp_floor1' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms Geospatial.Examples.ThreeSpaces.space3_vault_ntpp_floor1
+
+/-- info: 'Geospatial.World.Constraint.holds_image' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.World.Constraint.holds_image
+
+/-- info: 'Geospatial.World.valid_image_equiv' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.World.valid_image_equiv
+
+/-- info: 'Geospatial.World.deformation_breaks_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.World.deformation_breaks_disjoint
+
+/-- info: 'Geospatial.World.free_mono' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.World.free_mono
+
+/-- info: 'Geospatial.World.disjoint_free_occupied' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.World.disjoint_free_occupied
+
+/-- info: 'Geospatial.World.cobs_eq_sub' depends on axioms: [propext, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.World.cobs_eq_sub
+
+/-- info: 'Geospatial.World.mem_cobs_iff' depends on axioms: [propext, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.World.mem_cobs_iff
+
+/-- info: 'Geospatial.World.visible_comm' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.World.visible_comm
+
+/-- info: 'Geospatial.World.Visible.mono' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.World.Visible.mono
+
+/-- info: 'Geospatial.World.not_visible_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.World.not_visible_of_mem
+
+/-- info: 'Geospatial.World.visible_segment' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.World.visible_segment
