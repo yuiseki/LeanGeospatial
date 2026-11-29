@@ -1284,3 +1284,63 @@ project adds an `axiom` or leaves a proof unfinished (which shows up as
 /-- info: 'Geospatial.Network.not_reachable_bot' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms Geospatial.Network.not_reachable_bot
+
+/-- info: 'Geospatial.World.Sep.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.World.Sep.disjoint
+
+/-- info: 'Geospatial.World.Sep.image' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.World.Sep.image
+
+/-- info: 'Geospatial.World.Sep.image_isometry' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.World.Sep.image_isometry
+
+/-- info: 'Geospatial.World.sep_run' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.World.sep_run
+
+/-- info: 'Geospatial.World.disjoint_run' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.World.disjoint_run
+
+/-- info: 'Geospatial.World.sep_run_uniform' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.World.sep_run_uniform
+
+/-- info: 'Geospatial.World.disjoint_run_of_summable' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.World.disjoint_run_of_summable
+
+/-- info: 'Geospatial.World.violation_subset' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.World.violation_subset
+
+/-- info: 'Geospatial.World.violation_le' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.World.violation_le
+
+/-- info: 'Geospatial.World.violation_le_integral' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.World.violation_le_integral
+
+/-- info: 'Geospatial.World.within_of_margin' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.World.within_of_margin
+
+/-- info: 'Geospatial.World.touch_unstable' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.World.touch_unstable
+
+/-- info: 'Geospatial.World.zero_clearance_unstable' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.World.zero_clearance_unstable
+
+/-- info: 'Geospatial.World.discrete_free_not_continuous' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.World.discrete_free_not_continuous
+
+/-- info: 'Geospatial.World.free_near_sample' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.World.free_near_sample

@@ -196,9 +196,9 @@ theorem counterexample_spherical_resolution_loss (z : ℕ) :
     have hlt : ε / r < 1 / r := (div_lt_div_iff_of_pos_right hr_pos).mpr hε_lt_one
     have hpos : (0 : ℝ) < 1 / r := div_pos one_pos hr_pos
     rw [habs0, habs1, habs2]
-    rw [if_neg (by push_neg; intro _; exact hlt)]
-    rw [if_neg (by linarith)]
-    rw [if_pos hpos.le]
+    rw [ite_eq_right (by push Not; intro _; exact hlt)]
+    rw [ite_eq_right (by linarith)]
+    rw [ite_eq_left hpos.le]
   have huv_q : faceUV q = Point2D.mk ε 0 := by
     unfold faceUV
     rw [hface_q]
