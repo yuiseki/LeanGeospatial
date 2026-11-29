@@ -16,7 +16,13 @@
 # with its own axiom audit (`Joint/Axioms.lean`). None of the three libraries
 # imports another; only this throwaway project imports all three.
 #
-# This script is identical in the three repositories.
+# With LEAN_SPATIAL_STATISTICS set to a checkout of LeanSpatialStatistics, the
+# fourth library joins: it must pin the same toolchain and Mathlib, and the
+# `JointWorld` library in LeanGeodesy's `joint/` directory (the theorems that
+# join all four: spherical random fields, statistically generated terrain,
+# georeferenced cameras, constrained world generation) is built as well.
+#
+# This script is identical in the repositories.
 set -euo pipefail
 
 geodesy=$(cd "$1" && pwd)
@@ -32,7 +38,11 @@ mathlib_rev() {
 
 toolchain=$(cat "$geodesy/lean-toolchain")
 rev=$(mathlib_rev "$geodesy")
-for lib in "$geospatial" "$compgeom"; do
+stats=""
+if [ -n "${LEAN_SPATIAL_STATISTICS:-}" ]; then
+  stats=$(cd "$LEAN_SPATIAL_STATISTICS" && pwd)
+fi
+for lib in "$geospatial" "$compgeom" $stats; do
   if [ "$toolchain" != "$(cat "$lib/lean-toolchain")" ]; then
     echo "lean-toolchain differs: $geodesy has $toolchain, $lib has $(cat "$lib/lean-toolchain")" >&2
     exit 1
@@ -42,13 +52,15 @@ for lib in "$geospatial" "$compgeom"; do
     exit 1
   fi
 done
-echo "All three pin $toolchain and Mathlib $rev"
+echo "All pin $toolchain and Mathlib $rev"
 
 cd "$work"
 echo "$toolchain" > lean-toolchain
+targets='"Joint"'
+if [ -n "$stats" ]; then targets='"Joint", "JointWorld"'; fi
 cat > lakefile.toml <<TOML
 name = "joint"
-defaultTargets = ["Joint"]
+defaultTargets = [$targets]
 
 [[lean_lib]]
 name = "Joint"
@@ -67,9 +79,23 @@ name = "lean-computational-geometry"
 path = "$compgeom"
 TOML
 
-rm -rf Joint Joint.lean
+rm -rf Joint Joint.lean JointWorld JointWorld.lean
 cp -R "$geodesy/joint/Joint" Joint
 cp "$geodesy/joint/Joint.lean" Joint.lean
+if [ -n "$stats" ]; then
+  cat >> lakefile.toml <<TOML
+
+[[lean_lib]]
+name = "JointWorld"
+globs = ["JointWorld", "JointWorld.*"]
+
+[[require]]
+name = "lean-spatial-statistics"
+path = "$stats"
+TOML
+  cp -R "$geodesy/joint/JointWorld" JointWorld
+  cp "$geodesy/joint/JointWorld.lean" JointWorld.lean
+fi
 
 cat > False.lean <<'LEAN'
 import LeanGeodesy
@@ -88,3 +114,6 @@ if lake env lean False.lean > /dev/null 2>&1; then
   exit 1
 fi
 echo "LeanGeodesy, LeanGeospatial and LeanComputationalGeometry share one plane, one space and one sphere"
+if [ -n "$stats" ]; then
+  echo "LeanSpatialStatistics joins them: JointWorld builds"
+fi
