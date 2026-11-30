@@ -1,6 +1,9 @@
 name = "lean-geospatial"
 version = "0.1.0"
 defaultTargets = ["LeanGeospatial", "lean-geospatial", "lean-geospatial-prover"]
+# Mathlib v4.35.0 sets `requiresModuleSystem`; this library does not use the
+# module system yet, so opt out of the per-import Lake warning.
+allowNonModules = true
 
 [[lean_lib]]
 name = "LeanGeospatial"
@@ -17,9 +20,9 @@ root = "ProverMain"
 [[require]]
 name = "mathlib"
 scope = "leanprover-community"
-rev = "v4.34.0"
+rev = "v4.35.0"
 
 [[require]]
 name = "lean-computational-geometry"
 git = "https://github.com/yuiseki/LeanComputationalGeometry"
-rev = "3e7966ae5586dcc77c54d93755e1454601b166ce"
+rev = "ca03eb86bffee2abf52dfae94340c90803653521"

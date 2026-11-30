@@ -1,5 +1,5 @@
 import LeanGeospatial.Topology
-import Mathlib.Data.SetLike.Basic
+import Mathlib.Basic.SetLike.Basic
 
 /-!
 # Regular closed regions
