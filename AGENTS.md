@@ -58,7 +58,7 @@ What joins them:
   axioms (`propext`, `Classical.choice`, `Quot.sound`), and each has an axiom
   audit that fails the build if that changes.
 - One version. All three pin the same Lean toolchain and the same Mathlib
-  revision (currently Lean `v4.34.0`, Mathlib `v4.34.0`). Upgrade them
+  revision (currently Lean `v4.35.0`, Mathlib `v4.35.0`). Upgrade them
   together: a project that requires the three libraries resolves a single
   Mathlib, so if the pins drift apart they can no longer be imported together.
 - One topology. LeanGeospatial's relations are defined from Mathlib's

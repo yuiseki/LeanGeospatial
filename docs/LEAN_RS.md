@@ -129,10 +129,9 @@ for `Graph.check` therefore transfers directly to `Graph.checkList`.
 
 ## Toolchain and module notes
 
-- Upstream lean-rs pins Lean `v4.35.0`, while LeanGeospatial, LeanGeodesy and
-  LeanComputationalGeometry pin Lean `v4.34.0` and Mathlib `v4.34.0` together
-  (see `AGENTS.md`). `lean-rust` builds unchanged under Lean `v4.34.0`
-  (`lake +leanprover/lean4:v4.34.0 build lean-rust`), generating Rust from
+- Upstream lean-rs pins Lean `v4.35.0`, the same toolchain that
+  LeanGeospatial, LeanGeodesy and LeanComputationalGeometry pin together with
+  Mathlib `v4.35.0` (see `AGENTS.md`). `lean-rust` generates Rust from
   `LeanGeospatial.Prover.DE9IMClaim` and `LeanGeospatial.ValidatorList`.
 - Each generated module defines its own copies of the types it mentions, so
   `Relation` generated from two modules gives two Rust types unless
