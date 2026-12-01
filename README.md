@@ -1032,6 +1032,7 @@ makes the build fail. CI also greps for `sorry` and `admit`.
 | `LeanGeospatial/Spaces/Unified.lean` | Unified `ℝ²`/`S²`/`ℝ³` semantics, space-generality audit, and connected RCC8 completeness on `S²` and 2-manifolds |
 | `LeanGeospatial/Spaces/Maps.lean` | Map preservation hierarchy (`inclS2`, `radialProj`, `stereoHomeomorph : S² \ {N} ≃ₜ ℝ²`) and metric-vs-topological counterexamples |
 | `LeanGeospatial/Spaces/IntrinsicVsAmbient.lean` | Intrinsic vs ambient space separation on `S²`/`ℝ²` inside `ℝ³`, intrinsic vs ambient dimension, and `PO` vs ambient `Touches` flips |
+| `LeanGeospatial/Spaces/RationalStereographic.lean` | Rational inverse-stereographic coordinates are dense in the whole unit sphere, including the chart's omitted pole |
 | `LeanGeospatial/Spaces/ApproximationSummary.lean` | Mathematical justification of 2D approximation (local map projection topology vs metric, 2.5D terrain, footprint extrusion, underground structure counterexample) |
 | `LeanGeospatial/Spaces/SphericalPartition.lean` | Pullback & face-indexed `HierarchicalPartition`s and 6-face gnomonic `sphericalHierarchy` on `S²` with resolution-loss and same-cell counterexamples |
 | `LeanGeospatial/Spaces/Exact3D.lean` | GIS-free exact integer RCC8 on `S²` (`IRect.rcc8_holds_S2`) and 3D boxes (`IBox3.rcc8_holds`, `IBox3.intersectsB_iff`) |

@@ -54,6 +54,7 @@ import LeanGeospatial.SpatialPartition
 import LeanGeospatial.Spaces.Unified
 import LeanGeospatial.Spaces.Maps
 import LeanGeospatial.Spaces.IntrinsicVsAmbient
+import LeanGeospatial.Spaces.RationalStereographic
 import LeanGeospatial.Spaces.ApproximationSummary
 import LeanGeospatial.Spaces.SphericalPartition
 import LeanGeospatial.Spaces.Exact3D

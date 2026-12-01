@@ -28,6 +28,7 @@ import LeanGeospatial.Examples.Prover
 import LeanGeospatial.Examples.ComputationalPolygon
 import LeanGeospatial.Examples.SFGeometries
 import LeanGeospatial.Examples.ThreeSpaces
+import LeanGeospatial.Spaces.RationalStereographic
 
 /-!
 # Axiom audit
@@ -1344,3 +1345,12 @@ project adds an `axiom` or leaves a proof unfinished (which shows up as
 /-- info: 'Geospatial.World.free_near_sample' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms Geospatial.World.free_near_sample
+
+
+/-- info: 'Geospatial.Spaces.RationalStereographic.denseRange_rationalSphericalPoint' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.Spaces.RationalStereographic.denseRange_rationalSphericalPoint
+
+/-- info: 'Geospatial.Spaces.RationalStereographic.rationalSphericalPoint_hasRationalCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms Geospatial.Spaces.RationalStereographic.rationalSphericalPoint_hasRationalCoordinates
